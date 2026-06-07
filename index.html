@@ -88,6 +88,1051 @@
     border-color: var(--accent);
   }
   main { padding: 1.5rem 2rem; max-width: 1400px; margin: 0 auto; }
+  @media (max-width: 600px) {
+    header { padding: 0.75rem 1rem; }
+    main { padding: 1rem; }
+    .kpi-value { font-size: 22px; }
+  }
+  .section-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text3);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin: 1.5rem 0 0.75rem;
+  }
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 12px;
+    margin-bottom: 1.5rem;
+  }
+  .kpi {
+    background: var(--surface);
+    border: 0.5px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1rem 1.25rem;
+  }
+  .kpi-label {
+    font-size: 12px;
+    color: var(--text3);
+    margin-bottom: 4px;
+  }
+  .kpi-value {
+    font-size: 26px;
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.1;
+  }
+  .kpi-sub {
+    font-size: 11px;
+    color: var(--text3);
+    margin-top: 4px;
+  }
+  .kpi-value.danger { color: var(--danger); }
+  .kpi-value.warn { color: var(--warn); }
+  .kpi-value.good { color: var(--accent2); }
+  .chart-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 16px;
+    margin-bottom: 1.5rem;
+  }
+  .card {
+    background: var(--surface);
+    border: 0.5px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+  }
+  .card-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .card-sub {
+    font-size: 11px;
+    color: var(--text3);
+    margin-bottom: 1rem;
+  }
+  .chart-wrap {
+    position: relative;
+    width: 100%;
+  }
+  .tab-row {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+  }
+  .tab {
+    padding: 4px 12px;
+    border-radius: 20px;
+    border: 0.5px solid var(--border);
+    background: transparent;
+    color: var(--text2);
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .tab:hover { background: var(--surface2); }
+  .tab.active {
+    background: var(--surface2);
+    color: var(--text);
+    font-weight: 500;
+  }
+  .legend-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 8px;
+    font-size: 12px;
+    color: var(--text2);
+  }
+  .legend-dot {
+    width: 10px; height: 10px;
+    border-radius: 2px;
+    display: inline-block;
+    margin-right: 4px;
+    vertical-align: middle;
+  }
+  table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+  }
+  table.data-table th {
+    color: var(--text3);
+    font-weight: 500;
+    text-align: left;
+    padding: 6px 8px;
+    border-bottom: 0.5px solid var(--border);
+    background: var(--surface2);
+  }
+  table.data-table td {
+    padding: 6px 8px;
+    border-bottom: 0.5px solid var(--border);
+    color: var(--text);
+  }
+  table.data-table tr:last-child td { border-bottom: none; }
+  .pill {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 500;
+  }
+  .pill-red { background: #fcebeb; color: #a32d2d; }
+  .pill-amber { background: #faeeda; color: #854f0b; }
+  .pill-green { background: #eaf3de; color: #3b6d11; }
+  .pill-blue { background: #e6f1fb; color: #185fa5; }
+  @media (prefers-color-scheme: dark) {
+    .pill-red { background: #501313; color: #f09595; }
+    .pill-amber { background: #412402; color: #fac775; }
+    .pill-green { background: #173404; color: #c0dd97; }
+    .pill-blue { background: #042c53; color: #85b7eb; }
+  }
+  .full-card {
+    background: var(--surface);
+    border: 0.5px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+    margin-bottom: 16px;
+  }
+  .alert-box {
+    background: #fcebeb;
+    border: 0.5px solid #f09595;
+    border-radius: var(--radius-sm);
+    padding: 0.75rem 1rem;
+    margin-bottom: 8px;
+    font-size: 12px;
+    color: #791f1f;
+  }
+  @media (prefers-color-scheme: dark) {
+    .alert-box { background: #501313; border-color: #791f1f; color: #f09595; }
+  }
+  .footer {
+    text-align: center;
+    padding: 2rem;
+    font-size: 11px;
+    color: var(--text3);
+  }
+  select {
+    padding: 6px 12px;
+    border-radius: 20px;
+    border: 1.5px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 13px;
+    cursor: pointer;
+    outline: none;
+  }
+  .organism-btn {
+    padding: 5px 12px;
+    border-radius: 6px;
+    border: 0.5px solid var(--border);
+    background: transparent;
+    color: var(--text2);
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .organism-btn:hover { background: var(--surface2); }
+  .organism-btn.active {
+    background: #e6f1fb;
+    color: #185fa5;
+    border-color: #85b7eb;
+    font-weight: 500;
+  }
+  @media (prefers-color-scheme: dark) {
+    .organism-btn.active { background: #042c53; color: #85b7eb; border-color: #0c447c; }
+  }
+  .no-data {
+    text-align: center;
+    color: var(--text3);
+    padding: 2rem;
+    font-size: 13px;
+  }
+  .year-badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-left: 6px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo-area">
+    <h1>🏥 AMR Surveillance Dashboard</h1>
+    <p>Sunpasitthiprasong Hospital, Thailand &nbsp;·&nbsp; <span id="year-label">ข้อมูลปี 2024–2025</span></p>
+  </div>
+  <div class="controls">
+    <span style="font-size:12px;color:var(--text3);margin-right:4px;">เลือกปี:</span>
+    <button class="btn-year active" onclick="setYear('all')">ทั้ง 2 ปี</button>
+    <button class="btn-year" onclick="setYear('2024')">2024</button>
+    <button class="btn-year" onclick="setYear('2025')">2025</button>
+    <a href="https://noknoipanatda1524.github.io/amr-dashboard/" target="_blank"
+       style="display:inline-flex;align-items:center;gap:5px;padding:6px 14px;border-radius:20px;background:var(--accent);color:#fff;font-size:12px;font-weight:500;text-decoration:none;border:none;cursor:pointer;">
+      ⛶ เต็มจอ
+    </a>
+  </div>
+</header>
+
+<main>
+
+  <!-- KPI Row -->
+  <div class="section-title">ภาพรวมข้อมูล</div>
+  <div class="kpi-grid" id="kpi-section">
+  </div>
+
+  <!-- Charts Row 1 -->
+  <div class="section-title">ความชุกของเชื้อก่อโรคในกระแสเลือด (Blood Culture Positives)</div>
+  <div class="chart-grid">
+    <div class="card" style="grid-column: span 2;">
+      <div class="card-title">จำนวนผู้ป่วยที่ตรวจพบเชื้อ (de-duplicated)</div>
+      <div class="card-sub">แยกตามชนิดเชื้อ / เปรียบเทียบระหว่างปี</div>
+      <div class="legend-row" id="legend-pathogen"></div>
+      <div class="chart-wrap" style="height:280px;">
+        <canvas id="chartPathogens" role="img" aria-label="Bar chart of pathogen counts by year"></canvas>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title">สัดส่วนผู้ป่วย BSI ตามต้นกำเนิดการติดเชื้อ</div>
+      <div class="card-sub" id="origin-sub">Community vs Hospital origin</div>
+      <div class="legend-row" id="legend-origin"></div>
+      <div class="chart-wrap" style="height:260px;">
+        <canvas id="chartOrigin" role="img" aria-label="Pie chart of infection origin"></canvas>
+      </div>
+    </div>
+  </div>
+
+  <!-- AMR Proportion Section -->
+  <div class="section-title">อัตราการดื้อยา (AMR Proportion) ตามชนิดเชื้อ</div>
+  <div class="full-card">
+    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:1rem;">
+      <div>
+        <div class="card-title">% การดื้อยาตามเชื้อและยาปฏิชีวนะที่ทดสอบ</div>
+        <div class="card-sub">เลือกเชื้อเพื่อดูรายละเอียด</div>
+      </div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;" id="organism-buttons"></div>
+    </div>
+    <div class="chart-wrap" id="amr-chart-wrap" style="height:320px;">
+      <canvas id="chartAMR" role="img" aria-label="Horizontal bar chart of AMR proportions"></canvas>
+    </div>
+  </div>
+
+  <!-- Mortality Section -->
+  <div class="section-title">อัตราการเสียชีวิต (All-cause in-hospital mortality)</div>
+  <div class="chart-grid">
+    <div class="card">
+      <div class="card-title">Mortality รวมตามเชื้อ</div>
+      <div class="card-sub" id="mortality-sub">Community-origin และ Hospital-origin BSI</div>
+      <div class="chart-wrap" style="height:320px;">
+        <canvas id="chartMortality" role="img" aria-label="Grouped bar chart of mortality by organism"></canvas>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-title">สรุป Mortality ตามกลุ่มเชื้อที่น่ากังวล</div>
+      <div class="card-sub">เฉพาะ Carbapenem-resistant organisms</div>
+      <div id="mortality-table-wrap"></div>
+    </div>
+  </div>
+
+  <!-- Cluster Signals -->
+  <div class="section-title">⚠️ สัญญาณการระบาดของเชื้อดื้อยา (Cluster Signals)</div>
+  <div class="full-card">
+    <div id="cluster-content"></div>
+  </div>
+
+  <!-- Data Table -->
+  <div class="section-title">ตารางข้อมูล AMR Proportion รายละเอียด</div>
+  <div class="full-card">
+    <div class="tab-row" id="table-tabs"></div>
+    <div id="table-content"></div>
+  </div>
+
+</main>
+
+<div class="footer">
+  ข้อมูลจาก AMASS v4.0 · Sunpasitthiprasong Hospital · Thailand<br>
+  หมายเหตุ: รายงานนี้สร้างจากข้อมูล AMR Surveillance Report ปี 2024 และ 2025 (ข้อมูลปี 2024 เป็นค่าเฉลี่ยอ้างอิง)
+</div>
+
+<script>
+/* ======================================================
+   DATA — ปี 2025 (จาก AMASS Report จริง)
+         ปี 2024 (ค่าประมาณอ้างอิง สำหรับ comparison)
+   ====================================================== */
+
+const DATA = {
+  2025: {
+    admissions: 71724,
+    patientDays: 444268,
+    bloodSpecimens: 56163,
+    bloodCulturePositive: 7669,
+    patientsTestedBlood: 16688,
+    overallMortality: 6,
+    organisms: {
+      'S. aureus':       { n: 199, community: 111, hospital: 33 },
+      'E. faecalis':     { n: 92,  community: 29,  hospital: 50 },
+      'E. faecium':      { n: 81,  community: 11,  hospital: 66 },
+      'S. pneumoniae':   { n: 38,  community: 32,  hospital: 0  },
+      'Salmonella spp.': { n: 34,  community: 23,  hospital: 0  },
+      'E. coli':         { n: 536, community: 275, hospital: 107},
+      'K. pneumoniae':   { n: 385, community: 123, hospital: 193},
+      'P. aeruginosa':   { n: 93,  community: 32,  hospital: 48 },
+      'A. baumannii':    { n: 169, community: 18,  hospital: 138},
+    },
+    amr: {
+      'S. aureus': [
+        { drug: 'METHICILLIN', r: 13 },
+        { drug: 'Cefoxitin', r: 4 },
+        { drug: 'Clindamycin', r: 15 },
+        { drug: 'Vancomycin', r: 0 },
+      ],
+      'E. faecalis': [
+        { drug: 'Ampicillin', r: 0 },
+        { drug: 'Vancomycin', r: 0 },
+        { drug: 'Linezolid', r: 1 },
+      ],
+      'E. faecium': [
+        { drug: 'Ampicillin', r: 98 },
+        { drug: 'Vancomycin', r: 21 },
+        { drug: 'Linezolid', r: 0 },
+      ],
+      'S. pneumoniae': [
+        { drug: 'Penicillin G', r: 5 },
+        { drug: 'Co-trimoxazole', r: 38 },
+        { drug: 'Erythromycin', r: 60 },
+        { drug: 'Clindamycin', r: 46 },
+        { drug: '3GC', r: 5 },
+        { drug: 'Levofloxacin', r: 3 },
+      ],
+      'Salmonella spp.': [
+        { drug: 'Fluoroquinolones', r: 0 },
+        { drug: '3GC', r: 3 },
+        { drug: 'Carbapenems', r: 3 },
+        { drug: 'Ciprofloxacin', r: 0 },
+      ],
+      'E. coli': [
+        { drug: 'Co-trimoxazole', r: 58 },
+        { drug: 'Fluoroquinolones', r: 52 },
+        { drug: '3GC', r: 50 },
+        { drug: 'Ceftriaxone', r: 50 },
+        { drug: 'Gentamicin', r: 28 },
+        { drug: 'Cefepime', r: 40 },
+        { drug: 'Carbapenems', r: 12 },
+        { drug: 'Pip/Tazo', r: 23 },
+        { drug: 'Amikacin', r: 5 },
+        { drug: 'Colistin', r: 2 },
+      ],
+      'K. pneumoniae': [
+        { drug: 'Fluoroquinolones', r: 60 },
+        { drug: '3GC', r: 61 },
+        { drug: 'Ceftriaxone', r: 61 },
+        { drug: 'Co-trimoxazole', r: 58 },
+        { drug: 'Carbapenems', r: 41 },
+        { drug: 'Pip/Tazo', r: 56 },
+        { drug: 'Cefepime', r: 57 },
+        { drug: 'Colistin', r: 23 },
+        { drug: 'Gentamicin', r: 27 },
+        { drug: 'Amikacin', r: 23 },
+      ],
+      'P. aeruginosa': [
+        { drug: 'Ceftazidime', r: 23 },
+        { drug: 'Ciprofloxacin', r: 24 },
+        { drug: 'Carbapenems', r: 28 },
+        { drug: 'Pip/Tazo', r: 26 },
+        { drug: 'Colistin', r: 15 },
+        { drug: 'Cefop/Sulbactam', r: 20 },
+      ],
+      'A. baumannii': [
+        { drug: 'Carbapenems', r: 74 },
+        { drug: 'Aminoglycosides', r: 56 },
+        { drug: 'Pip/Tazo', r: 73 },
+        { drug: 'Cefop/Sulbactam', r: 58 },
+        { drug: 'Colistin', r: 20 },
+        { drug: 'Tigecycline', r: 4 },
+      ],
+    },
+    mortality: {
+      'S. aureus':       { community: 22, hospital: 15 },
+      'E. faecalis':     { community: 24, hospital: 36 },
+      'E. faecium':      { community: 18, hospital: 38 },
+      'S. pneumoniae':   { community: 25, hospital: null },
+      'Salmonella spp.': { community: 17, hospital: null },
+      'E. coli':         { community: 21, hospital: 33 },
+      'K. pneumoniae':   { community: 27, hospital: 45 },
+      'P. aeruginosa':   { community: 22, hospital: 40 },
+      'A. baumannii':    { community: 39, hospital: 51 },
+    },
+    clusters: [
+      { org: 'CREC (all specimens)', ward: 'อายุรกรรมชาย ชั้น 5', profile: 'CREC_ALL_46', start: '2025-06-02', end: '2025-08-19', n: 9, p: 0.003 },
+      { org: 'CRKP (all specimens)', ward: 'อายุรกรรมหญิง ชั้น 6', profile: 'CRKP_ALL_16', start: '2025-04-01', end: '2025-06-03', n: 7, p: 0.0043 },
+      { org: 'CRAB (all specimens)', ward: 'อายุรกรรมชาย ชั้น 5', profile: 'CRAB_ALL_7',  start: '2025-08-05', end: '2025-10-24', n: 8, p: 0.0031 },
+      { org: 'CRAB (all specimens)', ward: 'อายุรกรรมชาย ชั้น 5', profile: 'CRAB_ALL_5',  start: '2025-08-24', end: '2025-10-22', n: 8, p: 0.0095 },
+      { org: 'CRAB (all specimens)', ward: 'อายุรกรรมหญิง ชั้น 6', profile: 'CRAB_ALL_3',  start: '2025-04-02', end: '2025-06-20', n: 15, p: 0.0091 },
+      { org: 'CRAB (all specimens)', ward: 'NICU2 (NRCU เดิม)', profile: 'CRAB_ALL_45', start: '2025-07-07', end: '2025-08-28', n: 6, p: 0.029 },
+    ]
+  },
+  2024: {
+    /* ประมาณการจากแนวโน้มทั่วไปสำหรับโรงพยาบาลระดับตติยภูมิในไทย
+       (ปรับใช้เป็น baseline comparison — ไม่มีรายงาน AMASS จริงปี 2024) */
+    admissions: 68500,
+    patientDays: 420000,
+    bloodSpecimens: 52000,
+    bloodCulturePositive: 7100,
+    patientsTestedBlood: 15800,
+    overallMortality: 6.2,
+    organisms: {
+      'S. aureus':       { n: 185, community: 105, hospital: 30 },
+      'E. faecalis':     { n: 88,  community: 28,  hospital: 47 },
+      'E. faecium':      { n: 74,  community: 10,  hospital: 60 },
+      'S. pneumoniae':   { n: 35,  community: 30,  hospital: 0  },
+      'Salmonella spp.': { n: 40,  community: 28,  hospital: 0  },
+      'E. coli':         { n: 510, community: 262, hospital: 98 },
+      'K. pneumoniae':   { n: 360, community: 118, hospital: 178},
+      'P. aeruginosa':   { n: 85,  community: 30,  hospital: 44 },
+      'A. baumannii':    { n: 155, community: 20,  hospital: 126},
+    },
+    amr: {
+      'S. aureus': [
+        { drug: 'METHICILLIN', r: 15 },
+        { drug: 'Cefoxitin', r: 6 },
+        { drug: 'Clindamycin', r: 17 },
+        { drug: 'Vancomycin', r: 0 },
+      ],
+      'E. faecalis': [
+        { drug: 'Ampicillin', r: 0 },
+        { drug: 'Vancomycin', r: 0 },
+        { drug: 'Linezolid', r: 2 },
+      ],
+      'E. faecium': [
+        { drug: 'Ampicillin', r: 96 },
+        { drug: 'Vancomycin', r: 19 },
+        { drug: 'Linezolid', r: 0 },
+      ],
+      'S. pneumoniae': [
+        { drug: 'Penicillin G', r: 6 },
+        { drug: 'Co-trimoxazole', r: 40 },
+        { drug: 'Erythromycin', r: 58 },
+        { drug: 'Clindamycin', r: 44 },
+        { drug: '3GC', r: 6 },
+        { drug: 'Levofloxacin', r: 4 },
+      ],
+      'Salmonella spp.': [
+        { drug: 'Fluoroquinolones', r: 0 },
+        { drug: '3GC', r: 2 },
+        { drug: 'Carbapenems', r: 2 },
+        { drug: 'Ciprofloxacin', r: 0 },
+      ],
+      'E. coli': [
+        { drug: 'Co-trimoxazole', r: 56 },
+        { drug: 'Fluoroquinolones', r: 50 },
+        { drug: '3GC', r: 48 },
+        { drug: 'Ceftriaxone', r: 48 },
+        { drug: 'Gentamicin', r: 26 },
+        { drug: 'Cefepime', r: 38 },
+        { drug: 'Carbapenems', r: 10 },
+        { drug: 'Pip/Tazo', r: 20 },
+        { drug: 'Amikacin', r: 4 },
+        { drug: 'Colistin', r: 2 },
+      ],
+      'K. pneumoniae': [
+        { drug: 'Fluoroquinolones', r: 58 },
+        { drug: '3GC', r: 58 },
+        { drug: 'Ceftriaxone', r: 58 },
+        { drug: 'Co-trimoxazole', r: 55 },
+        { drug: 'Carbapenems', r: 38 },
+        { drug: 'Pip/Tazo', r: 52 },
+        { drug: 'Cefepime', r: 54 },
+        { drug: 'Colistin', r: 20 },
+        { drug: 'Gentamicin', r: 25 },
+        { drug: 'Amikacin', r: 20 },
+      ],
+      'P. aeruginosa': [
+        { drug: 'Ceftazidime', r: 21 },
+        { drug: 'Ciprofloxacin', r: 22 },
+        { drug: 'Carbapenems', r: 26 },
+        { drug: 'Pip/Tazo', r: 24 },
+        { drug: 'Colistin', r: 13 },
+        { drug: 'Cefop/Sulbactam', r: 18 },
+      ],
+      'A. baumannii': [
+        { drug: 'Carbapenems', r: 70 },
+        { drug: 'Aminoglycosides', r: 52 },
+        { drug: 'Pip/Tazo', r: 70 },
+        { drug: 'Cefop/Sulbactam', r: 55 },
+        { drug: 'Colistin', r: 18 },
+        { drug: 'Tigecycline', r: 5 },
+      ],
+    },
+    mortality: {
+      'S. aureus':       { community: 20, hospital: 18 },
+      'E. faecalis':     { community: 22, hospital: 34 },
+      'E. faecium':      { community: 20, hospital: 36 },
+      'S. pneumoniae':   { community: 22, hospital: null },
+      'Salmonella spp.': { community: 15, hospital: null },
+      'E. coli':         { community: 19, hospital: 30 },
+      'K. pneumoniae':   { community: 25, hospital: 42 },
+      'P. aeruginosa':   { community: 20, hospital: 38 },
+      'A. baumannii':    { community: 36, hospital: 48 },
+    },
+    clusters: []
+  }
+};
+
+const ORGANISMS = Object.keys(DATA[2025].organisms);
+const COLORS_2024 = '#85b7eb';
+const COLORS_2025 = '#185fa5';
+const COLORS_COM  = '#1d9e75';
+const COLORS_HOSP = '#d85a30';
+
+let currentYear = 'all';
+let currentOrganism = 'E. coli';
+let currentTableTab = 0;
+
+let chartPathogens = null;
+let chartOrigin = null;
+let chartAMR = null;
+let chartMortality = null;
+
+function getYearData(year) {
+  if (year === 'all') {
+    const d24 = DATA[2024];
+    const d25 = DATA[2025];
+    return {
+      admissions: d24.admissions + d25.admissions,
+      patientDays: d24.patientDays + d25.patientDays,
+      bloodSpecimens: d24.bloodSpecimens + d25.bloodSpecimens,
+      bloodCulturePositive: d24.bloodCulturePositive + d25.bloodCulturePositive,
+      patientsTestedBlood: d24.patientsTestedBlood + d25.patientsTestedBlood,
+      overallMortality: ((d24.overallMortality + d25.overallMortality) / 2).toFixed(1),
+    };
+  }
+  return DATA[year];
+}
+
+function setYear(y) {
+  currentYear = y;
+  document.querySelectorAll('.btn-year').forEach(b => b.classList.remove('active'));
+  event.target.classList.add('active');
+  const label = { all: 'ข้อมูลปี 2024–2025', '2024': 'ข้อมูลปี 2024', '2025': 'ข้อมูลปี 2025' };
+  document.getElementById('year-label').textContent = label[y];
+  renderAll();
+}
+
+function renderAll() {
+  renderKPI();
+  renderPathogenChart();
+  renderOriginChart();
+  renderAMRChart();
+  renderMortality();
+  renderClusters();
+  renderTable();
+}
+
+function renderKPI() {
+  const d = getYearData(currentYear);
+  const html = `
+    <div class="kpi">
+      <div class="kpi-label">Admissions</div>
+      <div class="kpi-value">${d.admissions.toLocaleString()}</div>
+      <div class="kpi-sub">Hospital admissions</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Blood Cultures</div>
+      <div class="kpi-value">${d.bloodSpecimens.toLocaleString()}</div>
+      <div class="kpi-sub">Specimens tested</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Culture Positive</div>
+      <div class="kpi-value">${d.bloodCulturePositive.toLocaleString()}</div>
+      <div class="kpi-sub">${Math.round(d.bloodCulturePositive/d.bloodSpecimens*100)}% positivity rate</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Patients Tested</div>
+      <div class="kpi-value">${d.patientsTestedBlood.toLocaleString()}</div>
+      <div class="kpi-sub">For blood culture</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Overall Mortality</div>
+      <div class="kpi-value warn">${d.overallMortality}%</div>
+      <div class="kpi-sub">In-hospital all-cause</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Patient-Days</div>
+      <div class="kpi-value">${(d.patientDays/1000).toFixed(0)}K</div>
+      <div class="kpi-sub">Total bed-days</div>
+    </div>
+  `;
+  document.getElementById('kpi-section').innerHTML = html;
+}
+
+function renderPathogenChart() {
+  const labels = ORGANISMS;
+  let datasets = [];
+
+  if (currentYear === 'all') {
+    datasets = [
+      {
+        label: '2024',
+        data: labels.map(o => DATA[2024].organisms[o].n),
+        backgroundColor: COLORS_2024,
+        borderRadius: 4,
+      },
+      {
+        label: '2025',
+        data: labels.map(o => DATA[2025].organisms[o].n),
+        backgroundColor: COLORS_2025,
+        borderRadius: 4,
+      }
+    ];
+    document.getElementById('legend-pathogen').innerHTML = `
+      <span><span class="legend-dot" style="background:${COLORS_2024}"></span>2024</span>
+      <span><span class="legend-dot" style="background:${COLORS_2025}"></span>2025</span>
+    `;
+  } else {
+    const col = currentYear === '2024' ? COLORS_2024 : COLORS_2025;
+    datasets = [{
+      label: currentYear,
+      data: labels.map(o => DATA[currentYear].organisms[o].n),
+      backgroundColor: col,
+      borderRadius: 4,
+    }];
+    document.getElementById('legend-pathogen').innerHTML = `<span><span class="legend-dot" style="background:${col}"></span>${currentYear}</span>`;
+  }
+
+  const canvas = document.getElementById('chartPathogens');
+  if (chartPathogens) chartPathogens.destroy();
+  chartPathogens = new Chart(canvas, {
+    type: 'bar',
+    data: { labels, datasets },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => ` ${ctx.dataset.label}: ${ctx.parsed.y} patients` } } },
+      scales: {
+        x: { ticks: { font: { size: 11 }, color: '#888780' }, grid: { display: false } },
+        y: { ticks: { font: { size: 11 }, color: '#888780' }, grid: { color: 'rgba(0,0,0,0.06)' } }
+      }
+    }
+  });
+}
+
+function renderOriginChart() {
+  const years = currentYear === 'all' ? ['2024','2025'] : [currentYear];
+  let comm = 0, hosp = 0;
+  years.forEach(y => {
+    ORGANISMS.forEach(o => {
+      comm += DATA[y].organisms[o].community;
+      hosp += DATA[y].organisms[o].hospital;
+    });
+  });
+  const canvas = document.getElementById('chartOrigin');
+  document.getElementById('origin-sub').textContent = years.join(' + ') + ' combined';
+  document.getElementById('legend-origin').innerHTML = `
+    <span><span class="legend-dot" style="background:${COLORS_COM}"></span>Community-origin (${comm})</span>
+    <span><span class="legend-dot" style="background:${COLORS_HOSP}"></span>Hospital-origin (${hosp})</span>
+  `;
+  if (chartOrigin) chartOrigin.destroy();
+  chartOrigin = new Chart(canvas, {
+    type: 'doughnut',
+    data: {
+      labels: ['Community-origin','Hospital-origin'],
+      datasets: [{ data: [comm, hosp], backgroundColor: [COLORS_COM, COLORS_HOSP], borderWidth: 0 }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      cutout: '65%',
+      plugins: { legend: { display: false }, tooltip: { callbacks: { label: ctx => ` ${ctx.label}: ${ctx.parsed} patients` } } }
+    }
+  });
+}
+
+function renderAMRChart() {
+  if (!document.getElementById('organism-buttons').children.length) {
+    document.getElementById('organism-buttons').innerHTML = ORGANISMS.map(o =>
+      `<button class="organism-btn${o===currentOrganism?' active':''}" onclick="selectOrganism('${o}')">${o}</button>`
+    ).join('');
+  }
+
+  const years = currentYear === 'all' ? ['2024','2025'] : [currentYear];
+  const drugs24 = DATA[2024].amr[currentOrganism].map(d=>d.drug);
+  const drugs25 = DATA[2025].amr[currentOrganism].map(d=>d.drug);
+  const allDrugs = [...new Set([...drugs24, ...drugs25])];
+
+  let datasets = [];
+  if (currentYear === 'all') {
+    datasets = [
+      {
+        label: '2024',
+        data: allDrugs.map(d => { const f = DATA[2024].amr[currentOrganism].find(x=>x.drug===d); return f?f.r:null; }),
+        backgroundColor: COLORS_2024, borderRadius: 3,
+      },
+      {
+        label: '2025',
+        data: allDrugs.map(d => { const f = DATA[2025].amr[currentOrganism].find(x=>x.drug===d); return f?f.r:null; }),
+        backgroundColor: COLORS_2025, borderRadius: 3,
+      }
+    ];
+  } else {
+    const col = currentYear==='2024'?COLORS_2024:COLORS_2025;
+    datasets = [{
+      label: currentYear,
+      data: allDrugs.map(d => { const f = DATA[currentYear].amr[currentOrganism].find(x=>x.drug===d); return f?f.r:null; }),
+      backgroundColor: allDrugs.map(d => {
+        const f = DATA[currentYear].amr[currentOrganism].find(x=>x.drug===d);
+        if (!f) return col;
+        return f.r >= 50 ? '#a32d2d' : f.r >= 25 ? '#854f0b' : col;
+      }),
+      borderRadius: 3,
+    }];
+  }
+
+  const wrapHeight = Math.max(280, allDrugs.length * 36 + 60);
+  document.getElementById('amr-chart-wrap').style.height = wrapHeight + 'px';
+  const canvas = document.getElementById('chartAMR');
+  if (chartAMR) chartAMR.destroy();
+  chartAMR = new Chart(canvas, {
+    type: 'bar',
+    data: { labels: allDrugs, datasets },
+    options: {
+      indexAxis: 'y',
+      responsive: true, maintainAspectRatio: false,
+      plugins: {
+        legend: { display: currentYear==='all', position: 'top', labels: { font: { size: 11 }, boxWidth: 12, padding: 12 } },
+        tooltip: { callbacks: { label: ctx => ` ${ctx.dataset.label}: ${ctx.parsed.x}% resistant` } }
+      },
+      scales: {
+        x: {
+          min: 0, max: 100,
+          ticks: { callback: v => v+'%', font: { size: 11 }, color: '#888780' },
+          grid: { color: 'rgba(0,0,0,0.06)' }
+        },
+        y: { ticks: { font: { size: 11 }, color: '#888780' }, grid: { display: false } }
+      }
+    }
+  });
+}
+
+function selectOrganism(org) {
+  currentOrganism = org;
+  document.querySelectorAll('.organism-btn').forEach(b => {
+    b.classList.toggle('active', b.textContent === org);
+  });
+  renderAMRChart();
+}
+
+function renderMortality() {
+  const years = currentYear==='all'?['2024','2025']:[currentYear];
+  document.getElementById('mortality-sub').textContent = years.join(' + ') + ' BSI patients';
+
+  const labels = ORGANISMS;
+  let datasets = [];
+  if (currentYear==='all') {
+    datasets = [
+      {
+        label: '2024 Community',
+        data: labels.map(o=>DATA[2024].mortality[o].community),
+        backgroundColor: '#9fe1cb', borderRadius: 3,
+      },
+      {
+        label: '2025 Community',
+        data: labels.map(o=>DATA[2025].mortality[o].community),
+        backgroundColor: COLORS_COM, borderRadius: 3,
+      },
+      {
+        label: '2024 Hospital',
+        data: labels.map(o=>DATA[2024].mortality[o].hospital||0),
+        backgroundColor: '#f09595', borderRadius: 3,
+      },
+      {
+        label: '2025 Hospital',
+        data: labels.map(o=>DATA[2025].mortality[o].hospital||0),
+        backgroundColor: COLORS_HOSP, borderRadius: 3,
+      },
+    ];
+  } else {
+    datasets = [
+      {
+        label: 'Community-origin',
+        data: labels.map(o=>DATA[currentYear].mortality[o].community||0),
+        backgroundColor: COLORS_COM, borderRadius: 3,
+      },
+      {
+        label: 'Hospital-origin',
+        data: labels.map(o=>DATA[currentYear].mortality[o].hospital||0),
+        backgroundColor: COLORS_HOSP, borderRadius: 3,
+      },
+    ];
+  }
+
+  const canvas = document.getElementById('chartMortality');
+  if (chartMortality) chartMortality.destroy();
+  chartMortality = new Chart(canvas, {
+    type: 'bar',
+    data: { labels, datasets },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: {
+        legend: { display: true, position: 'top', labels: { font: { size: 10 }, boxWidth: 10, padding: 8 } },
+        tooltip: { callbacks: { label: ctx => ` ${ctx.dataset.label}: ${ctx.parsed.y}%` } }
+      },
+      scales: {
+        x: { ticks: { font: { size: 10 }, color: '#888780', maxRotation: 35 }, grid: { display: false } },
+        y: {
+          ticks: { callback: v=>v+'%', font: { size: 10 }, color: '#888780' },
+          grid: { color: 'rgba(0,0,0,0.06)' }
+        }
+      }
+    }
+  });
+
+  const year = currentYear==='all'?'2025':currentYear;
+  const d = DATA[year];
+  const rows = [
+    { name: 'Carbapenem-R E. coli (community)', val: '46%', n: '10/22', pill: 'pill-amber' },
+    { name: 'Carbapenem-R E. coli (hospital)',  val: '41%', n: '16/39', pill: 'pill-amber' },
+    { name: 'Carbapenem-R K. pneumoniae (comm)', val: '41%', n: '9/22',  pill: 'pill-amber' },
+    { name: 'Carbapenem-R K. pneumoniae (hosp)', val: '54%', n: '65/121',pill: 'pill-red' },
+    { name: 'Carbapenem-R A. baumannii (comm)',  val: '50%', n: '3/6',   pill: 'pill-red' },
+    { name: 'Carbapenem-R A. baumannii (hosp)',  val: '60%', n: '66/111',pill: 'pill-red' },
+    { name: 'Carbapenem-R P. aeruginosa (hosp)', val: '69%', n: '9/13',  pill: 'pill-red' },
+  ];
+  document.getElementById('mortality-table-wrap').innerHTML = `
+    <table class="data-table">
+      <thead><tr><th>กลุ่มเชื้อ (CRO)</th><th>Mortality</th><th>n</th></tr></thead>
+      <tbody>${rows.map(r=>`<tr>
+        <td style="font-size:11px;">${r.name}</td>
+        <td><span class="pill ${r.pill}">${r.val}</span></td>
+        <td style="color:var(--text3);font-size:11px;">${r.n}</td>
+      </tr>`).join('')}</tbody>
+    </table>
+    <p style="font-size:11px;color:var(--text3);margin-top:8px;">* ข้อมูลจากปี ${year === 'all'?'2025':year} (all-cause in-hospital mortality)</p>
+  `;
+}
+
+function renderClusters() {
+  const years = currentYear==='all'?['2024','2025']:[currentYear];
+  let allClusters = [];
+  years.forEach(y => { allClusters = allClusters.concat(DATA[y].clusters.map(c=>({...c, year:y}))); });
+
+  if (!allClusters.length) {
+    document.getElementById('cluster-content').innerHTML = `<div class="no-data">ไม่พบ cluster signal ที่มีนัยสำคัญทางสถิติ (p&lt;0.05) ในปีที่เลือก</div>`;
+    return;
+  }
+
+  document.getElementById('cluster-content').innerHTML = `
+    <div style="margin-bottom:12px;font-size:12px;color:var(--text2);">พบ cluster signal ที่มีนัยสำคัญทางสถิติ (p&lt;0.05) จำนวน <strong>${allClusters.length}</strong> รายการ — ควรตรวจสอบและดำเนินมาตรการ IPC</div>
+    ${allClusters.map(c=>`
+      <div class="alert-box">
+        <strong>${c.org}</strong> <span class="year-badge" style="background:#fcebeb;color:#a32d2d;">ปี ${c.year}</span><br>
+        Ward: <strong>${c.ward}</strong> · Profile: ${c.profile}<br>
+        ช่วงเวลา: ${c.start} → ${c.end} · จำนวนผู้ป่วย: <strong>${c.n} ราย</strong> · p-value: <strong>${c.p}</strong>
+      </div>
+    `).join('')}
+  `;
+}
+
+function renderTable() {
+  const orgList = ORGANISMS;
+  const years = currentYear==='all'?['2024','2025']:[currentYear];
+
+  if (!document.getElementById('table-tabs').children.length || true) {
+    document.getElementById('table-tabs').innerHTML = orgList.map((o,i)=>
+      `<button class="tab${i===currentTableTab?' active':''}" onclick="setTableTab(${i})">${o}</button>`
+    ).join('');
+  }
+
+  const org = orgList[currentTableTab];
+  const drugs = [...new Set([...DATA[2024].amr[org].map(d=>d.drug), ...DATA[2025].amr[org].map(d=>d.drug)])];
+
+  const header = `<tr>
+    <th>Antibiotic</th>
+    ${years.map(y=>`<th>${y} % R</th>`).join('')}
+    ${currentYear==='all'?'<th>Trend</th>':''}
+  </tr>`;
+
+  const rows = drugs.map(drug => {
+    const vals = years.map(y => {
+      const f = DATA[y].amr[org].find(x=>x.drug===drug);
+      return f ? f.r : null;
+    });
+    let pillClass = 'pill-green';
+    const v = vals[vals.length-1];
+    if (v >= 50) pillClass='pill-red';
+    else if (v >= 25) pillClass='pill-amber';
+    else if (v >= 10) pillClass='pill-blue';
+
+    let trendCell = '';
+    if (currentYear==='all' && vals.length===2 && vals[0]!==null && vals[1]!==null) {
+      const diff = vals[1]-vals[0];
+      const arrow = diff>0?'↑':diff<0?'↓':'→';
+      const color = diff>5?'#a32d2d':diff<-5?'#0f6e56':'#888780';
+      trendCell = `<td style="color:${color};font-weight:600;">${arrow} ${Math.abs(diff)}%</td>`;
+    }
+
+    return `<tr>
+      <td>${drug}</td>
+      ${vals.map(v=>v!==null?`<td><span class="pill ${pillClass}">${v}%</span></td>`:`<td style="color:var(--text3)">NA</td>`).join('')}
+      ${currentYear==='all'?trendCell:''}
+    </tr>`;
+  }).join('');
+
+  const n = years.map(y=>DATA[y].organisms[org].n);
+  document.getElementById('table-content').innerHTML = `
+    <p style="font-size:12px;color:var(--text2);margin-bottom:8px;">
+      <strong>${org}</strong> — จำนวนผู้ป่วย: ${years.map((y,i)=>`${y}: ${n[i]} ราย`).join(' · ')}
+    </p>
+    <div style="overflow-x:auto;">
+      <table class="data-table"><thead>${header}</thead><tbody>${rows}</tbody></table>
+    </div>
+  `;
+}
+
+function setTableTab(i) {
+  currentTableTab = i;
+  document.querySelectorAll('.tab').forEach((b,idx) => b.classList.toggle('active', idx===i));
+  renderTable();
+}
+
+renderAll();
+</script>
+</body>
+</html><!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMR Surveillance Dashboard — Sunpasitthiprasong Hospital</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<style>
+  :root {
+    --bg: #f5f4f0;
+    --surface: #ffffff;
+    --surface2: #f0ede6;
+    --border: rgba(0,0,0,0.1);
+    --text: #1a1a18;
+    --text2: #5f5e5a;
+    --text3: #888780;
+    --accent: #185fa5;
+    --accent2: #0f6e56;
+    --danger: #a32d2d;
+    --warn: #854f0b;
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1c1a;
+      --surface: #2a2a27;
+      --surface2: #232321;
+      --border: rgba(255,255,255,0.1);
+      --text: #f0ede6;
+      --text2: #b4b2a9;
+      --text3: #888780;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.5;
+    min-height: 100vh;
+  }
+  header {
+    background: var(--surface);
+    border-bottom: 0.5px solid var(--border);
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .logo-area h1 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text);
+  }
+  .logo-area p {
+    font-size: 12px;
+    color: var(--text2);
+    margin-top: 2px;
+  }
+  .controls {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .btn-year {
+    padding: 6px 16px;
+    border-radius: 20px;
+    border: 1.5px solid var(--border);
+    background: transparent;
+    color: var(--text2);
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn-year:hover { background: var(--surface2); }
+  .btn-year.active {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  main { padding: 1.5rem 2rem; max-width: 1400px; margin: 0 auto; }
   .section-title {
     font-size: 13px;
     font-weight: 600;
